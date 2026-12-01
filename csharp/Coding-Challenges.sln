@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "solution-items", "solution-items", "{93BF175B-5901-4C69-9910-905A5EB53958}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+		Directory.Build.props = Directory.Build.props
+		global.json = global.json
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode", "AdventOfCode\AdventOfCode.csproj", "{6A4B458A-FC91-4A42-B83C-11712E74CAE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerRank", "HackerRank\HackerRank.csproj", "{924A6B0C-7D74-4850-B96D-76D024DC37CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode", "LeetCode\LeetCode.csproj", "{FFB64764-1B87-4410-9C4A-AB484F2FCA90}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A4B458A-FC91-4A42-B83C-11712E74CAE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A4B458A-FC91-4A42-B83C-11712E74CAE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A4B458A-FC91-4A42-B83C-11712E74CAE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A4B458A-FC91-4A42-B83C-11712E74CAE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{924A6B0C-7D74-4850-B96D-76D024DC37CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{924A6B0C-7D74-4850-B96D-76D024DC37CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{924A6B0C-7D74-4850-B96D-76D024DC37CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{924A6B0C-7D74-4850-B96D-76D024DC37CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFB64764-1B87-4410-9C4A-AB484F2FCA90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFB64764-1B87-4410-9C4A-AB484F2FCA90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFB64764-1B87-4410-9C4A-AB484F2FCA90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFB64764-1B87-4410-9C4A-AB484F2FCA90}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

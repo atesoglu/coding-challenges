@@ -1,0 +1,23 @@
+<Project>
+    <!-- Centralized build properties for all C# projects -->
+
+    <PropertyGroup>
+        <!-- Target Framework: .NET 10.0 (latest) -->
+        <TargetFramework>net10.0</TargetFramework>
+
+        <!-- C# Language Version: Latest (14.0 with .NET 10.0) -->
+        <LangVersion>latest</LangVersion>
+
+        <!-- Modern C# Features -->
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <!-- Documentation -->
+        <GenerateDocumentationFile>false</GenerateDocumentationFile>
+
+        <!-- Reproducible Builds -->
+        <Deterministic>true</Deterministic>
+        <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    </PropertyGroup>
+
+</Project>
