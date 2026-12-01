@@ -2,6 +2,10 @@
 
 This repository contains coding challenge solutions across multiple platforms and languages.
 
+## About This Repository
+
+This repository was reorganized into a fresh, single-commit history to consolidate a previously long and verbose commit history. All existing source code and project files were preserved across C++, C#, Go, and Rust, along with the LICENSE, README.md, and .gitignore.
+
 ## Purpose
 
 This repo is organized to:
@@ -17,12 +21,8 @@ This repo is organized to:
 coding-challenges/
 ├── csharp/
 │   ├── AdventOfCode/             C# AdventOfCode solution project
-│   │   ├── Y2015/
-│   │   │   ├── Challenges/        Solver classes and input files
-│   │   │   └── Year2015Tests.cs   Consolidated year test class
-│   │   ├── Y2016/
-│   │   │   ├── Challenges/
-│   │   │   └── Year2016Tests.cs
+│   │   ├── Y2015/                Year 2015 challenges + inputs
+│   │   ├── Y2016/                Year 2016 challenges + inputs
 │   │   └── ...
 │   ├── HackerRank/               C# HackerRank solution project
 │   ├── LeetCode/                 C# LeetCode solution project
@@ -34,7 +34,6 @@ coding-challenges/
 │   ├── CMakeLists.txt            CMake build definition
 │   ├── include/                  Shared C++ headers
 │   ├── src/                      C++ runner source files
-│   ├── cmake-build-debug/        Generated CMake build output
 │   └── README.md                 C++ implementation overview
 ├── go/                          Go implementation placeholder
 │   └── README.md

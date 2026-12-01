@@ -17,7 +17,6 @@ cpp/
 │   ├── HackerRank_runner.cpp
 │   ├── LeetCode_runner.cpp
 │   └── temp.cpp
-├── cmake-build-debug/          Generated build output and binaries
 └── README.md                   This file
 ```
 
