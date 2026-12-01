@@ -1,10 +1,6 @@
-# Coding Challenges - Multi-Language Repository
+# Coding Challenges
 
 This repository contains coding challenge solutions across multiple platforms and languages.
-
-## About This Repository
-
-This repository was reorganized into a fresh, single-commit history to consolidate a previously long and verbose commit history. All existing source code and project files were preserved across C++, C#, Go, and Rust, along with the LICENSE, README.md, and .gitignore.
 
 ## Purpose
 

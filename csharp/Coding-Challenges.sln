@@ -5,6 +5,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "solution-items", "solution-
 		README.md = README.md
 		Directory.Build.props = Directory.Build.props
 		global.json = global.json
+		Directory.Packages.props = Directory.Packages.props
+		..\README.md = ..\README.md
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode", "AdventOfCode\AdventOfCode.csproj", "{6A4B458A-FC91-4A42-B83C-11712E74CAE3}"
