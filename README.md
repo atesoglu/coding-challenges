@@ -9,7 +9,7 @@ This repo is organized to:
 - Collect algorithmic problem solutions for AdventOfCode, LeetCode, and HackerRank
 - Keep implementations in multiple languages
 - Preserve a consistent project organization across those languages
-- Support future Go and Rust implementations
+- Support Go and Rust implementations
 
 ## Repository Structure
 
@@ -31,8 +31,14 @@ coding-challenges/
 │   ├── include/                  Shared C++ headers
 │   ├── src/                      C++ runner source files
 │   └── README.md                 C++ implementation overview
-├── go/                          Go implementation placeholder
-│   └── README.md
+├── go/                          Go implementation
+│   ├── AdventOfCode/            Go AdventOfCode solution project
+│   │   ├── go.mod               Go module definition
+│   │   ├── Y2026/               Year 2026 challenges + inputs
+│   │   │   ├── day01/           Day 1 solution package
+│   │   │   └── ...
+│   │   └── README.md            Go implementation overview
+│   └── README.md                Go implementation overview
 ├── rust/                        Rust implementation placeholder
 │   └── README.md
 ├── LICENSE                      Repository license
@@ -67,20 +73,33 @@ cmake --build cpp/cmake-build-debug
 ./cpp/cmake-build-debug/bin/AdventOfCode --year 2024 --day 1
 ```
 
+### Go - AdventOfCode
+
+```bash
+cd go/AdventOfCode
+go test ./Y2026/day01/
+```
+
 ## Languages
 
 - **C#**: Implemented and available under `csharp/`
 - **C++**: Implemented and available under `cpp/`
-- **Go**: Placeholder directory with planned implementation
+- **Go**: Implemented and available under `go/AdventOfCode/`
 - **Rust**: Placeholder directory with planned implementation
 
 ## Notes
 
 - C# projects are organized as separate solution projects under `csharp/`
 - C++ uses a CMake-based runner structure in `cpp/`
-- `go/` and `rust/` currently contain planned placeholder documentation only
-- AdventOfCode C# solutions are currently organized around `Y####/Challenges` plus consolidated `Year####Tests`
-- AdventOfCode challenge inputs are copied to output via patterns in `csharp/AdventOfCode/AdventOfCode.csproj`
+- Go uses a standard module layout under `go/AdventOfCode/` with each day
+  as its own package under `Y####/dayNN/`
+- `rust/` currently contains planned placeholder documentation only
+- AdventOfCode C# solutions are currently organized around `Y####/Challenges`
+  plus consolidated `Year####Tests`
+- AdventOfCode challenge inputs are copied to output via patterns in
+  `csharp/AdventOfCode/AdventOfCode.csproj`
+- Go AdventOfCode inputs are read directly from `input.txt` in each day's
+  package directory
 
 ## License
 
