@@ -4,16 +4,15 @@ using System.Text;
 namespace AdventOfCode.Y2026.Challenges;
 
 /// <summary>
-/// Day 1 scenario: Y 2026 D 01 Challenge Name.
+/// Day 1 scenario: Dusty Shed.
 /// This class implements Advent of Code 2026 Day 1 rules for both puzzle parts.
 /// Embedded assertions keep expected answers and implementation behavior together.
 /// </summary>
-[DisplayName("Day 1: Y 2026 D 01 Challenge Name")]
-public class Day01Y2026D01ChallengeName
+[DisplayName("Day 1: Dusty Shed")]
+public class Day01DustyShed
 {
-    private static int PartOneExpectedResult => 0;
-    private static int PartTwoExpectedResult => 0;
-
+    private static int PartOneExpectedResult => 57062816;
+    private static int PartTwoExpectedResult => 163021374;
 
     [Fact]
     public void VerifyPartOneResult()
@@ -31,24 +30,36 @@ public class Day01Y2026D01ChallengeName
 
     //------------------------------------- Solution -------------------------------------//
 
-    private static readonly string Input = File.ReadAllText(Path.Combine("Y2026", "Inputs", "Day01Y2026D01ChallengeName-input.txt"), Encoding.UTF8);
+    private static readonly string Input = File.ReadAllText(Path.Combine("Y2026", "Inputs", "Day01-DustyShed-input.txt"), Encoding.UTF8);
+    private static IReadOnlyCollection<int> _ids = [];
+    
     /// <summary>
     /// Executes the solution logic for Part One of this challenge.
     /// </summary>
     /// <returns>The computed Part One answer as a <c>int</c>.</returns>
-    private static int ExecutePartOne()
+    private static long ExecutePartOne()
     {
-        var output = 0;
+        ParseIds();
+        
+        var output = _ids.GroupBy(id => id).OrderByDescending(o => o.Count()).Select(g => g.Key).Take(3).Aggregate((a, b) => a * b);
         return output;
     }
+
     /// <summary>
     /// Executes the solution logic for Part Two of this challenge.
     /// </summary>
     /// <returns>The computed Part Two answer as a <c>int</c>.</returns>
-    private static int ExecutePartTwo()
+    private static long ExecutePartTwo()
     {
-        var output = 0;
+        ParseIds();
+        
+        var output = _ids.GroupBy(id => id).OrderBy(o => o.Count()).Select(g => g.Key).Take(3).Aggregate((a, b) => a * b);
         return output;
+    }
+
+    private static void ParseIds()
+    {
+        _ids = Input.Split(Environment.NewLine, StringSplitOptions.RemoveEmptyEntries).Select(int.Parse).ToList();
     }
 }
 
