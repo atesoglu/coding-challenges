@@ -30,9 +30,9 @@ public class Day01DustyShed
 
     //------------------------------------- Solution -------------------------------------//
 
-    private static readonly string Input = File.ReadAllText(Path.Combine("Y2026", "Inputs", "Day01-DustyShed-input.txt"), Encoding.UTF8);
+    private static readonly string Input = File.ReadAllText(Path.Combine("Y2026", "Inputs", "Day01DustyShed-input.txt"), Encoding.UTF8);
     private static IReadOnlyCollection<int> _ids = [];
-    
+
     /// <summary>
     /// Executes the solution logic for Part One of this challenge.
     /// </summary>
@@ -40,7 +40,7 @@ public class Day01DustyShed
     private static long ExecutePartOne()
     {
         ParseIds();
-        
+
         var output = _ids.GroupBy(id => id).OrderByDescending(o => o.Count()).Select(g => g.Key).Take(3).Aggregate((a, b) => a * b);
         return output;
     }
@@ -52,15 +52,18 @@ public class Day01DustyShed
     private static long ExecutePartTwo()
     {
         ParseIds();
-        
+
         var output = _ids.GroupBy(id => id).OrderBy(o => o.Count()).Select(g => g.Key).Take(3).Aggregate((a, b) => a * b);
         return output;
     }
 
     private static void ParseIds()
     {
+        if (_ids.Count != 0)
+        {
+            return;
+        }
+        
         _ids = Input.Split(Environment.NewLine, StringSplitOptions.RemoveEmptyEntries).Select(int.Parse).ToList();
     }
 }
-
-
